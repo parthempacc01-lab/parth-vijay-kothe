@@ -1,0 +1,177 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 9520 >> stream
+0.06 0.06 0.08 rg
+BT /F2 20 Tf 1 0 0 1 44 752 Tm (PARTH VIJAY KOTHE) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 9.2 Tf 1 0 0 1 44 738 Tm (Software Engineering \(SDE\)  |  Backend Systems  |  Applied AI / ML) Tj ET
+0.32 0.32 0.36 rg
+BT /F1 8.4 Tf 1 0 0 1 44 725 Tm (Nagpur, Maharashtra, India   |   +91-8731941445   |   parthkothe71@gmail.com   |   github.com/parthemp) Tj ET
+0.82 0.82 0.86 RG 0.6 w
+44 719 m 568 719 l S
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 705 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 701 m 568 701 l S
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 44 689 Tm (Computer Science undergraduate at IIIT Agartala focused on Software Engineering \(SDE\), systems programming, and applied) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 44 677.4 Tm (AI/ML. Built a local-first GraphRAG code intelligence engine \(Python, Tree-sitter, hybrid retrieval\), a C++20 partitioned) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 44 665.8 Tm (message broker with a custom binary TCP protocol and sanitizer-verified CI, and a full-stack career platform \(Next.js,) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 44 654.1999999999999 Tm (TypeScript, FastAPI, Docker\). Strong grounding in DSA, DBMS, Operating Systems, Computer Networks, and test-driven) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 44 642.5999999999999 Tm (engineering.) Tj ET
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 620.9999999999999 Tm (EDUCATION) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 616.9999999999999 m 568 616.9999999999999 l S
+0.08 0.08 0.1 rg
+BT /F2 9.4 Tf 1 0 0 1 44 604.9999999999999 Tm (Indian Institute of Information Technology \(IIIT\) Agartala) Tj ET
+0.25 0.25 0.3 rg
+BT /F2 8.5 Tf 1 0 0 1 523.12 604.9999999999999 Tm (2024 - 2028) Tj ET
+0.2 0.2 0.24 rg
+BT /F1 8.6 Tf 1 0 0 1 44 592.9999999999999 Tm (B.Tech, Computer Science and Engineering   |   CGPA: 7.6 / 10.0) Tj ET
+0.35 0.35 0.4 rg
+BT /F1 8.2 Tf 1 0 0 1 44 581.4999999999999 Tm (Coursework: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Computer Organization) Tj ET
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 565.4999999999999 Tm (TECHNICAL SKILLS) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 561.4999999999999 m 568 561.4999999999999 l S
+0.1 0.1 0.13 rg
+BT /F2 8.4 Tf 1 0 0 1 44 549.4999999999999 Tm (Languages:) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.4 Tf 1 0 0 1 144 549.4999999999999 Tm (C++ \(C++20\), Python, TypeScript, JavaScript, SQL, Java) Tj ET
+0.1 0.1 0.13 rg
+BT /F2 8.4 Tf 1 0 0 1 44 538.2999999999998 Tm (AI / ML & Retrieval:) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.4 Tf 1 0 0 1 144 538.2999999999998 Tm (RAG, GraphRAG, Hybrid Search \(BM25/FTS + Vector\), Reranking, Tree-sitter AST, Ollama, Applied ML) Tj ET
+0.1 0.1 0.13 rg
+BT /F2 8.4 Tf 1 0 0 1 44 527.0999999999998 Tm (Systems & Backend:) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.4 Tf 1 0 0 1 144 527.0999999999998 Tm (FastAPI, SQLAlchemy, REST APIs, Node.js, TCP/IP, Binary Protocols, Concurrency, Append-Only Logs) Tj ET
+0.1 0.1 0.13 rg
+BT /F2 8.4 Tf 1 0 0 1 44 515.8999999999997 Tm (Frontend:) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.4 Tf 1 0 0 1 144 515.8999999999997 Tm (React, Next.js, Tailwind CSS, Responsive UI, Accessible Components) Tj ET
+0.1 0.1 0.13 rg
+BT /F2 8.4 Tf 1 0 0 1 44 504.69999999999976 Tm (Databases & Tools:) Tj ET
+0.18 0.18 0.22 rg
+BT /F1 8.4 Tf 1 0 0 1 144 504.69999999999976 Tm (PostgreSQL, pgvector, SQLite, Redis, Docker, Git, GitHub Actions, CI/CD, Sanitizers, Linux) Tj ET
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 483.4999999999998 Tm (SELECTED ENGINEERING PROJECTS) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 479.4999999999998 m 568 479.4999999999998 l S
+0.08 0.08 0.1 rg
+BT /F2 9.4 Tf 1 0 0 1 44 467.4999999999998 Tm (DevGraph  |  AST-Aware Codebase & Git-History GraphRAG Engine) Tj ET
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 1 0 0 1 425.92 467.4999999999998 Tm (Python · Tree-sitter · pgvector · Git) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 455.2999999999998 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 455.2999999999998 Tm (Engineered a local-first codebase Q&A engine uniting Tree-sitter AST parsing, Git commit history, dependency graphs, and) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 443.8999999999998 Tm (hybrid lexical + semantic retrieval across Python, TypeScript/JavaScript, Go, Java, and Rust repositories.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 432.49999999999983 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 432.49999999999983 Tm (Implemented symbol-relationship graph traversal, adaptive reranking \(RRF fusion\), and citation verification linking every) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 421.09999999999985 Tm (generated explanation to exact file paths, line spans, and Git commit hashes.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 409.6999999999999 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 409.6999999999999 Tm (Achieved 0.983 Recall@5 and 21.06 ms p95 latency on a project-reported 60-query local retrieval evaluation benchmark.) Tj ET
+0.08 0.08 0.1 rg
+BT /F2 9.4 Tf 1 0 0 1 44 395.2999999999999 Tm (StreamForge  |  C++20 Partitioned Message Broker) Tj ET
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 1 0 0 1 425.92 395.2999999999999 Tm (C++20 · TCP · Persistent Storage · CI) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 383.0999999999999 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 383.0999999999999 Tm (Built a partitioned append-only message broker in modern C++20 featuring a custom length-prefixed binary TCP protocol) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 371.69999999999993 Tm (\(produce, fetch, batch, commit offset\), persistent segment logs, and binary offset indexing.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 360.29999999999995 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 360.29999999999995 Tm (Implemented CRC32 integrity verification, crash-tail recovery for torn writes, configurable retention policies, durable) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 348.9 Tm (consumer offsets, and per-partition concurrency to eliminate global lock contention.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 337.5 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 337.5 Tm (Verified correctness with 72 unit/integration tests and sanitizer-enabled CI; recorded 48,007 msg/s median throughput and) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 326.1 Tm (2.19 ms p95 latency in a project-reported 4-client, 4-partition benchmark.) Tj ET
+0.08 0.08 0.1 rg
+BT /F2 9.4 Tf 1 0 0 1 44 311.70000000000005 Tm (IntoCareer  |  Full-Stack Career Management Platform) Tj ET
+0.35 0.35 0.4 rg
+BT /F1 8 Tf 1 0 0 1 418.24 311.70000000000005 Tm (Next.js · TypeScript · FastAPI · Docker) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 299.50000000000006 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 299.50000000000006 Tm (Developed a full-stack job-search workspace combining Kanban application tracking, PDF/DOCX resume parsing, job-to-resume) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 288.1000000000001 Tm (matching, explainable skill-gap analysis, and interview preparation.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 276.7000000000001 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 276.7000000000001 Tm (Architected authenticated FastAPI + SQLAlchemy REST services backed by automated tests and typed Next.js API contracts) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 265.3000000000001 Tm (inside a reproducible Docker Compose development environment.) Tj ET
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 241.90000000000012 Tm (ENGINEERING FOCUS & CORE STRENGTHS) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 237.90000000000012 m 568 237.90000000000012 l S
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 225.90000000000012 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 225.90000000000012 Tm (Systems & Reliability: Protocol framing, crash recovery, checksum verification, concurrency invariants, and) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 214.5000000000001 Tm (sanitizer-backed testing.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 203.1000000000001 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 203.1000000000001 Tm (Applied AI & Search: AST-aware chunking, hybrid lexical/vector retrieval, graph context expansion, reranking, and) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 191.7000000000001 Tm (evidence verification.) Tj ET
+0.23 0.51 0.96 rg
+BT /F2 8.6 Tf 1 0 0 1 47 180.3000000000001 Tm (-) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 180.3000000000001 Tm (Full-Stack Delivery: Clean API boundaries, typed TypeScript/Python contracts, containerized local environments, and) Tj ET
+0.16 0.16 0.19 rg
+BT /F1 8.6 Tf 1 0 0 1 56 168.9000000000001 Tm (automated CI checks.) Tj ET
+0.1 0.16 0.32 rg
+BT /F2 9.8 Tf 1 0 0 1 44 147.50000000000009 Tm (COMPETITIVE PROGRAMMING & PROBLEM SOLVING) Tj ET
+0.23 0.51 0.96 RG 0.9 w
+44 143.50000000000009 m 568 143.50000000000009 l S
+0.12 0.12 0.16 rg
+BT /F2 8.8 Tf 1 0 0 1 44 131.50000000000009 Tm (LeetCode: 200+ problems solved   |   CodeChef: 1,319 rating   |   Codeforces: 1,200 rating) Tj ET
+0.35 0.35 0.4 rg
+BT /F1 8.2 Tf 1 0 0 1 44 120.50000000000009 Tm (Consistent practice across graphs, dynamic programming, trees, greedy algorithms, and complexity optimization.) Tj ET
+0.86 0.86 0.9 RG 0.5 w
+44 36 m 568 36 l S
+0.48 0.48 0.54 rg
+BT /F1 7.6 Tf 1 0 0 1 44 24 Tm (Parth Vijay Kothe  -  Resume \(SDE & AI/ML\)  -  github.com/parthemp) Tj ET
+0.48 0.48 0.54 rg
+BT /F1 7.6 Tf 1 0 0 1 436.672 24 Tm (IIIT Agartala | B.Tech CSE 2024-2028) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+9968
+%%EOF
